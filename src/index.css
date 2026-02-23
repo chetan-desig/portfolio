@@ -1,0 +1,131 @@
+@import "@fontsource/fredoka/400.css";
+@import "@fontsource/fredoka/700.css";
+@import "@fontsource/gaegu/400.css";
+@import "@fontsource/gaegu/700.css";
+
+:root {
+  --bg-cream: #fdf6e3;
+  --text-dark: #1a1a1a;
+  --accent-red: #d9534f;
+  --accent-blue: #4a90e2;
+  --font-main: "Gaegu", sans-serif;
+  --font-heading: "Fredoka", sans-serif;
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+a,
+button,
+input,
+[href] {
+  cursor: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+.heading {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+canvas {
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Custom Cursor Styles */
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  background-color: var(--accent-red);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s;
+}
+
+.custom-cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 38px;
+  height: 38px;
+  border: 2px solid var(--accent-red);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99998;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, opacity 0.3s;
+  opacity: 0.6;
+}
+
+/* Utiltity Classes */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+section {
+  padding: 100px 0;
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 70px 0; }
+  h1, h2 { word-break: break-word; }
+}
+
+@media (max-width: 480px) {
+  section { padding: 50px 0; }
+}
+
+@media (hover: none) {
+  body { cursor: auto !important; }
+  a, button, input, [href] { cursor: auto !important; }
+  .custom-cursor, .custom-cursor-follower { display: none !important; }
+}
