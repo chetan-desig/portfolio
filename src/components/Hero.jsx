@@ -33,7 +33,7 @@ const Hero = () => {
         <div ref={taglineRef} className="hero-tagline-wrapper">
           <p className="hero-tagline">DESIGN WITH A HUMAN TOUCH</p>
           <div className="hero-hint-row">
-            <p className="hero-hint">for more, open the menu ↑</p>
+            <p className="hero-hint">like to see my work? go to <a href="https://www.behance.net/chetanpailla" target="_blank" rel="noreferrer">Behance</a>, <a href="https://chetandatta-portfolio.webflow.io/" target="_blank" rel="noreferrer">Landing Pages</a>, and <a href="https://www.linkedin.com/in/chetandattapailla/" target="_blank" rel="noreferrer">LinkedIn</a></p>
           </div>
         </div>
       </div>
